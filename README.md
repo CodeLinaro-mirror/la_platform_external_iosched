@@ -1,3 +1,9 @@
+This is a fork of https://github.com/google/iosched in order to use this project as a benchmark
+for the Android Gradle plugin.
+
+Changes made to the project to run the benchmark as prefixed by [Benchmark]
+
+
 Google I/O Android App
 ======================
 
