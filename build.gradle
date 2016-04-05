@@ -16,4 +16,4 @@
 
 // Top-level build file where you can add configuration options common to all sub-projects/modules.
 apply from: "../commonHeader.gradle"
-buildscript { apply from: "../commonBuildScript.gradle", to: buildscript }
+buildscript { apply from: "../commonBuildScript.gradle" }
